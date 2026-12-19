@@ -43,7 +43,7 @@ function tick(x,y,n,c){circle(x,y,24,c);g.lineCap='round';line(x-10,y,x-2,y+8,4,
 function intro(t){
  sky(false);let u=E(t,.16,2.1),v=E(t,5.08,6);let x=mix(960,1402,u)-v*916,sz=mix(810,335,u)+v*9;
  lathe(x,540,sz,t,.69);brand(x,540,sz*.54,t,t<1.1?mint:vio);
- alpha(O(t,1.12,2)*(1-v),()=>{txt('WINDOWS    /    VOICE CONTROL',126,233,31,mint,650);reveal('EVA',102,464,232,O(t,1.13,2.24));reveal('Skydive 的轻量替代',120,688,73,O(t,1.31,2.57));txt('独立开发的 Windows 语音助手',124,812,38,'#cccbd3',500)})
+ alpha(O(t,1.12,2)*(1-v),()=>{txt('WINDOWS    /    VOICE CONTROL',126,233,31,mint,650);reveal('EVA',102,464,232,O(t,1.13,2.24));reveal('Skydive 的低配版',120,688,73,O(t,1.31,2.57));txt('独立开发的 Windows 语音助手',124,812,38,'#cccbd3',500)})
 }
 function zero(t){
  sky(false);head(1,'本机优先');lathe(486,540,344,t+6,.69);

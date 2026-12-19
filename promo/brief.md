@@ -2,7 +2,7 @@
 
 为 Windows 用户与 GitHub 访客制作。时长 72 秒，3840 × 2160，30 fps，中文画面，无旁白。原创音乐、拟音和界面重绘。仅采用演示数据，不呈现真实聊天、桌面或地址。
 
-参考 Apple 的 [Designing Fluid Interfaces](https://developer.apple.com/videos/play/wwdc2018/803/) 的手势连续性和 [Mac mini](https://www.apple.com/newsroom/2024/10/apples-new-mac-mini-is-more-mighty-more-mini-and-built-for-apple-intelligence/) 的产品尺度转换。声音借鉴硬件按键的短促回弹，旋律另作。不使用任何参考片镜头、品牌图形或录音。Skydive 只作独立工具的定位参照，不虚构两款产品的对照测试。
+参考 Apple 的 [Designing Fluid Interfaces](https://developer.apple.com/videos/play/wwdc2018/803/) 的手势连续性和 [Mac mini](https://www.apple.com/newsroom/2024/10/apples-new-mac-mini-is-more-mighty-more-mini-and-built-for-apple-intelligence/) 的产品尺度转换。声音借鉴硬件按键的短促回弹，旋律另作。不使用任何参考片镜头、品牌图形或录音。开场用「Skydive 的低配版」说明产品定位，并标明 EVA 独立开发，不虚构两款产品的对照测试。
 
 ## Reel Read
 产品演示。考虑过一日时间轴、双屏对比、一个圆环的旅程。采用最后一种，让同一组声波从圆环进入按钮、唱片、路由、时间刻度。暗色发布会结合明亮的产品剖面。石墨与冷白为底，薄荷表示本地完成，淡紫表示识别或教学，琥珀表示确认。用粗细悬殊的系统无衬线、偏轴构图和细密同心车纹，避免浮空卡片墙、拟真凭据和堆叠特效。首秒五道声波升起。记忆点是 6 秒时拨盘成为 0，进入 12 秒的听写键。120 BPM，每两秒一小节。原创电钢琴与低音，交错切分和按键声跟随时间线。
