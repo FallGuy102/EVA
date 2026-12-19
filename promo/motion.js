@@ -43,35 +43,35 @@ function tick(x,y,n,c){circle(x,y,24,c);g.lineCap='round';line(x-10,y,x-2,y+8,4,
 function intro(t){
  sky(false);let u=E(t,.16,2.1),v=E(t,5.08,6);let x=mix(960,1402,u)-v*916,sz=mix(810,335,u)+v*9;
  lathe(x,540,sz,t,.69);brand(x,540,sz*.54,t,t<1.1?mint:vio);
- alpha(O(t,1.12,2)*(1-v),()=>{txt('EVA    /    WINDOWS',126,226,32,mint,650);reveal('想要轻一点的',115,411,102,O(t,1.13,2.24));reveal('Skydive？',108,591,173,O(t,1.31,2.57));txt('专注日常操作的独立语音助手',124,805,44,'#cccbd3',500)})
+ alpha(O(t,1.12,2)*(1-v),()=>{txt('WINDOWS    /    VOICE CONTROL',126,233,31,mint,650);reveal('EVA',102,464,232,O(t,1.13,2.24));reveal('Skydive 的轻量替代',120,688,73,O(t,1.31,2.57));txt('独立开发的 Windows 语音助手',124,812,38,'#cccbd3',500)})
 }
 function zero(t){
  sky(false);head(1,'本机优先');lathe(486,540,344,t+6,.69);
  alpha(1-E(t,0,.68),()=>brand(486,540,186,t,vio));alpha(O(t,.2,1.09),()=>{txt('0',486,487,250,white,600,'center');txt('云端 Token',486,671,43,mint,550,'center')});
- reveal('这些，都在本机完成。',914,285,73,O(t,.05,.97),fg,'left',894);
- ['唤醒与语音转写','打开应用、切换窗口','点按钮、执行已学规则'].forEach((s,i)=>{const u=O(t,1.35+i*.95,1.98+i*.95);alpha(u,()=>{let y=447+i*120;tick(954,y,1,mint);txt(s,1013+(1-u)*40,y,45);line(928,y+59,1788,y+59,1,'#fff3')})});
+ reveal('本地处理的日常指令',914,285,73,O(t,.05,.97),fg,'left',894);
+ ['唤醒与语音转写','打开应用、切换窗口','点击按钮、复用已学规则'].forEach((s,i)=>{const u=O(t,1.35+i*.95,1.98+i*.95);alpha(u,()=>{let y=447+i*120;tick(954,y,1,mint);txt(s,1013+(1-u)*40,y,45);line(928,y+59,1788,y+59,1,'#fff3')})});
  txt('Astra 教学与 Codex 任务另计用量',922,859,34,sub,450)
 }
 function dictate(t){
- sky(true);head(2,'按名称点击   /   Codex');let u=E(time,C.mic,C.mic+.48);
- reveal('连听写键，也能用说的。',960,230,83,O(t,.08,.91),ink,'center');
- pill(567,393,'伊娃，点击 Codex 的语音按钮。',t-.54,786);
+ sky(true);head(2,'按名称点击   /   Codex');let u=E(time,C.mic,C.mic+.48),end=E(t,5.51,6.03);
+ reveal('在 Codex 里开始听写',960,230,83,O(t,.08,.91),ink,'center');
+ pill(666,393,'伊娃，点击语音按钮。',t-.54,588);
  let y=514+90*(1-O(t,.22,1.18));card(248,y,1424,344,'#202125',50);txt('Codex',312,y+73,38,white,640);
- txt(u>.5?'正在听写…':'和 Codex 一起工作',313,y+170,44,u>.5?vio:dim,500);
+ alpha(1-end,()=>txt(u>.5?'正在听写…':'和 Codex 一起工作',313,y+170,44,u>.5?vio:dim,500));alpha(end,()=>txt('把场景里的灯光调暖一点。',313,y+170,45,white,500));
  txt('+',312,y+274,51,white);txt('GPT-6.3 Astra',1151,y+274,30,'#d0d0db',500);
- alpha(u,()=>wave(719,y+165,796,113,time,vio,68));
- at(1558,y+267,1-.16*sin(u*Math.PI),()=>{circle(0,0,51,u>.5?vio:'#393a42');if(u>.5)R(-14,-14,28,28,5,ink);else{R(-8,-24,16,30,8,white);g.beginPath();g.arc(0,0,16,0,Math.PI);g.lineWidth=4;g.strokeStyle=white;g.stroke();line(0,15,0,24,4,white)}});
- hit(1558,y+267,t-2.95,'#ab7bff');alpha(O(t,3.8,4.52),()=>txt('直接启动听写。发送、删除等敏感按钮会先询问。',960,925,35,sub,500,'center'))
+ alpha(u*(1-end),()=>wave(719,y+165,796,113,time,vio,68));
+ at(1558,y+267,1-.16*sin(u*Math.PI),()=>{circle(0,0,51,end>.5?white:u>.5?vio:'#393a42');if(end>.5){line(0,-20,0,21,5,ink);line(-18,-1,0,-20,5,ink);line(18,-1,0,-20,5,ink)}else if(u>.5)R(-14,-14,28,28,5,ink);else{R(-8,-24,16,30,8,white);g.beginPath();g.arc(0,0,16,0,Math.PI);g.lineWidth=4;g.strokeStyle=white;g.stroke();line(0,15,0,24,4,white)}});
+ hit(1558,y+267,t-2.95,'#ab7bff');alpha(O(t,3.8,4.52),()=>txt('听写结束后，内容留在输入框里，等你发送。',960,925,35,sub,500,'center'))
 }
 function song(t){
- sky(false);head(3,'按名称点击   /   媒体');header('下一首。','手不用动。','通过 Windows UI Automation 定位可用按钮。',t);pill(115,794,'点击网易云音乐的下一首。',t+.03,686);
+ sky(false);head(3,'按名称点击   /   媒体');reveal('按名称点击按钮',113,364,91,O(t,0,.92));alpha(O(t,.5,1.36),()=>{txt('普通按钮直接点击。',119,532,44,sub,500);txt('发送、删除、付款前先确认。',119,607,44,sub,500)});pill(115,794,'伊娃，点一下网易云的下一首。',t+.03,686);
  const u=E(time,C.skip,C.skip+.74);
  card(1010,181,735,712,'#222329');
  wrap(()=>{g.beginPath();g.roundRect(1020,189,710,560,42);g.clip();for(let i=0;i<2;i++)at(1377+760*(i-u),466,1,()=>{let c=i?'#b9b0ff':'#8de6ca';lathe(0,0,237,t*2,.24);circle(0,0,90,c);circle(0,0,14,ink);circle(0,0,197,'#19192180',45);txt(i?'02    /    POLARIS':'01    /    TIDELINE',0,267,29,c,620,'center')})});
  txt('Ⅱ',1375,814,46,white,750,'center');txt('◀',1190,810,39,white,600,'center');circle(1563,810,49,u>0?vio:'#393a42');txt('▶',1557,810,39,u>0?ink:white,600,'center');line(1579,790,1579,830,5,u>0?ink:white);hit(1563,810,t-2.6)
 }
 function modes(t){
- sky(true);head(4,'我的模式');reveal('一句「开工」，桌面就位。',960,225,84,O(t,0,.85),ink,'center');
+ sky(true);head(4,'我的模式');reveal('「伊娃，启动开工模式。」',960,225,84,O(t,0,.85),ink,'center');
  let a=E(t,.79,2),b=E(t,1.84,2.94),c=E(t,3.36,4.32);
  for(let i=0;i<2;i++)at(i?mix(770,987,b):mix(378,185,a),343+i*62*(1-b),1,()=>{
  let w=i?751:763;card(0,0,w,395,i?'#262533':'#202425',36);
@@ -81,19 +81,19 @@ function modes(t){
  alpha(O(t,2.85,3.55),()=>{txt('音量高于 50% 时，调到 30%',199,860,43,ink);R(920,849,635,21,10,'#d0d0d8');R(920,849,635*mix(.68,.3,c),21,10,'#6851ba');txt(Math.round(mix(68,30,c))+'%',1736,856,51,accent,640,'right')})
 }
 function teach(t){
- sky(false);head(5,'自动学习   /   首次遇到陌生说法');reveal('听不懂时，向 Astra 请教。',960,230,83,O(t,.02,.83),fg,'center');
- pill(342,400,'伊娃，谷歌里帮我点进 xQc 的 Kick 直播间。',t-.47,1236);
- const labels=[['01','GPT-6.3 Astra','整理成可执行的步骤'],['02','本机校验','核对浏览器、平台和账号'],['03','执行成功','保存同类表达的规则']];
+ sky(false);head(5,'自动学习   /   首次遇到新说法');reveal('Astra 如何教会 EVA',960,230,83,O(t,.02,.83),fg,'center');
+ pill(342,400,'伊娃，用谷歌浏览器带我去 Kick 看 xQc。',t-.47,1236);
+ const labels=[['01','GPT-6.3 Astra','将口语转成操作指令'],['02','本机校验','核对浏览器、平台、账号'],['03','执行成功','保存同类表达的规则']];
  labels.forEach(([n,title,small],i)=>{
  const s=O(t,1.8+i*1.78,2.52+i*1.78),x=129+i*568,y=552;
  if(i)line(x-69,y+113,x-69+69*s,y+113,4,s>.94?mint:'#585561');
  alpha(s,()=>{let m=i===2?mint:vio;card(x,y+47*(1-s),507,229,'#25262c',34);txt(n,x+35,y+46,27,m,600);txt(title,x+36,y+108,46,white,650);txt(small,x+36,y+181,33,'#bbbcc6',450);if(s>.94)tick(x+448,y+51,1,m)})
  });
- txt('教学会使用你的 Codex 额度。学习的是指令规则，模型权重保持不变。',960,883,34,sub,500,'center')
+ txt('教学使用 Codex 额度。EVA 在本机保存规则，不改动模型权重。',960,883,34,sub,500,'center')
 }
 function replay(t){
- sky(true);head(6,'本机复用');header('换个说法，','沿用刚学的规则。','匹配成功，跳过云端教学。',t);
- pill(112,800,'用 Chrome 带我去 Kick 看 xQc。',t+.2,785);
+ sky(true);head(6,'本机复用');reveal('再次打开直播间',112,346,90,O(t,0,.94));alpha(O(t,.56,1.45),()=>{txt('EVA 认出了相同的操作，',120,510,47,sub,500);txt('这次直接在本机执行。',120,590,47,sub,500)});
+ pill(112,800,'用 Chrome 打开 xQc 的 Kick 直播间。',t+.2,785);
  const p=O(t,.25,1.3),v=E(time,C.reuse,C.reuse+.58);
  at(986,215+(1-p)*150,1,()=>{card(0,0,792,622,'#1c1d21',42);
  R(55,43,680,68,34,'#34353b');txt(v>.3?'kick.com/xqc':'Chrome',94,79,31,white,530);
@@ -102,7 +102,7 @@ function replay(t){
  txt('xQc',86,410,110,white,700);txt('KICK    /    频道',91,499,29,mint,600);txt('已打开频道     ·     0 次 Astra 调用',394,580,31,mint,550,'center')})})
 }
 function handoff(t){
- sky(false);head(7,'Codex   /   项目转交');header('复杂的工作，','回到原会话。','自动匹配已有项目，确认后才发送。',t);
+ sky(false);head(7,'Codex   /   项目转交');reveal('继续上次的任务',112,351,90,O(t,.04,.94));alpha(O(t,.57,1.52),()=>{txt('EVA 找到对应的 Codex 会话，',120,510,46,sub,500);txt('等你确认后再转交。',120,590,46,sub,500)});
  pill(114,793,'让 Codex 继续优化游戏里的光照。',t,804);
  let u=E(time,C.pick,C.pick+.52);card(1010,194,740,682,'#25252c');txt('已有会话',1065,269,41,white,630);
  ['游戏原型    ·    场景光照','设计系统    ·    颜色规范','个人主页    ·    作品集'].forEach((a,i)=>{
@@ -128,7 +128,7 @@ function outro(t){
  sky(false);let u=E(t,.08,1.42);lathe(mix(490,960,u),mix(531,312,u),mix(330,151,u),-6-Math.min(t,4.6)*.6,.72);
  brand(mix(490,960,u),mix(531,312,u),mix(156,91,u),Math.min(t,4),mint,t<3.92);
  reveal('EVA',960,610,185,O(t,.57,1.74),white,'center');
- reveal('日常操作，留在本机。',960,775,59,O(t,1.24,2.2),white,'center');
+ reveal('Windows 本地语音助手',960,775,59,O(t,1.24,2.2),white,'center');
  alpha(O(t,1.85,2.69),()=>txt('GitHub    /    FallGuy102    /    EVA',960,930,37,mint,560,'center'))
 }
 const fn=[intro,zero,dictate,song,modes,teach,replay,handoff,voice,tech,outro];

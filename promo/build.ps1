@@ -27,7 +27,7 @@ try {
         if (!$ReusePicture) {
             Invoke-FilmStep node @($renderer,'.','--size','3840x2160','--fps','30','--workers','4','--crf','15','--out','qa/revised.mp4')
         }
-        Invoke-FilmStep ffmpeg @('-v','error','-y','-i','qa/revised.mp4','-i','audio/music.wav','-map','0:v:0','-map','1:a:0','-map_metadata','-1','-map_chapters','-1','-c:v','copy','-c:a','aac','-b:a','320k','-movflags','+faststart','-metadata','title=EVA · 少一步，到眼前','out/final.mp4')
+        Invoke-FilmStep ffmpeg @('-v','error','-y','-i','qa/revised.mp4','-i','audio/music.wav','-map','0:v:0','-map','1:a:0','-map_metadata','-1','-map_chapters','-1','-c:v','copy','-c:a','aac','-b:a','320k','-movflags','+faststart','-metadata','title=EVA · Windows 本地语音助手','out/final.mp4')
         Invoke-FilmStep node @($renderer,'.','--size','3840x2160','--poster','4.7','--out','out/poster.png')
         Invoke-FilmStep node @($renderer,'.','--size','1920x1080','--determinism')
         Invoke-FilmStep node @($renderer,'.','--size','1920x1080','--text-check','--out','qa/text')
