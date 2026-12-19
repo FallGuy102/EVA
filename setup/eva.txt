@@ -1,0 +1,24 @@
+y ī w á @yiwa
+y ī w ǎ @yiwa
+y ī w ā @yiwa
+y í w ǎ @yiwa
+y í w á @yiwa
+y ì w ǎ @yiwa
+y ì w á @yiwa
+ài w á @aiwa
+IY1 V AH0 @eva
+EY1 V AH0 @eva
+h ēi y ī w á @heyeva
+h ēi y ī w ǎ @heyeva
+h ēi y í w ǎ @heyeva
+h ēi y ī w ā @heyeva
+h ēi IY1 V AH0 @heyeva
+h ēi EY1 V AH0 @heyeva
+HH EY1 IY1 V AH0 @heyeva
+HH EY1 EY1 V AH0 @heyeva
+y ì b ǎ @skip
+y ī b ǎ @skip
+y í b ǎ @skip
+y ì w ǎn @skip
+y ī w ǎn @skip
+y í w ǎn @skip

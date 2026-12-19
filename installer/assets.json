@@ -1,0 +1,101 @@
+[
+  {
+    "name": "R2T2",
+    "url": "https://huggingface.co/cstr/confucius4-r2t2-GGUF/resolve/396d59b4e68ba635e082d57dfa3d7d393fe6ad9a/confucius4-r2t2-q4_k.gguf",
+    "target": "haolive/confucius4-r2t2-q4_k.gguf",
+    "hash": "138b8f359554f5fde48b52c7733fb0772d7eeeb9d3d6dfd341a9fb4cd0cff8c3",
+    "size": 1607208896,
+    "kind": "file",
+    "variant": "all"
+  },
+  {
+    "name": "Qwen",
+    "url": "https://huggingface.co/unsloth/Qwen3.5-0.8B-GGUF/resolve/6ab461498e2023f6e3c1baea90a8f0fe38ab64d0/Qwen3.5-0.8B-Q4_K_M.gguf",
+    "target": "Qwen3.5-0.8B-Q4_K_M.gguf",
+    "hash": "bd258782e35f7f458f8aced1adc053e6e92e89bc735ba3be89d38a06121dc517",
+    "size": 532517120,
+    "kind": "file",
+    "variant": "all"
+  },
+  {
+    "name": "cuda126",
+    "url": "https://github.com/minghe36/HaoLive.cpp/releases/download/v0.1.1/HaoLive-0.1.1-windows-x64-cuda126.zip",
+    "target": "haolive",
+    "hash": "c5fce8dd4ff56782fc0739c6edc82f266db5c6110d720dddadd20eefa2b7942f",
+    "size": 559224600,
+    "kind": "zip",
+    "variant": "cuda126"
+  },
+  {
+    "name": "vulkan",
+    "url": "https://github.com/minghe36/HaoLive.cpp/releases/download/v0.1.1/HaoLive-0.1.1-windows-x64-vulkan.zip",
+    "target": "haolive",
+    "hash": "12e2e3681f100aef9ff363b164c68d927de3c5636642af9b3dfaffaf0976f05b",
+    "size": 17941176,
+    "kind": "zip",
+    "variant": "vulkan"
+  },
+  {
+    "name": "cpu",
+    "url": "https://github.com/minghe36/HaoLive.cpp/releases/download/v0.1.1/HaoLive-0.1.1-windows-x64-cpu.zip",
+    "target": "haolive",
+    "hash": "cc8eb82cb1000852dcef844ef4914d7deeda248070f6e15d920028cbaed3973c",
+    "size": 1151251,
+    "kind": "zip",
+    "variant": "cpu"
+  },
+  {
+    "name": "llama",
+    "url": "https://github.com/ggml-org/llama.cpp/releases/download/b13433/llama-b13433-bin-win-vulkan-x64.zip",
+    "target": "llama",
+    "hash": "2c1859fc0fde6fa9d007f671c76a9f7f9aeaea5ddebee7ec98ef2198b9651afd",
+    "size": 30919574,
+    "kind": "zip",
+    "variant": "all"
+  },
+  {
+    "name": "kws",
+    "url": "https://github.com/k2-fsa/sherpa-onnx/releases/download/kws-models/sherpa-onnx-kws-zipformer-zh-en-3M-2025-12-20.tar.bz2",
+    "target": "sherpa-onnx-kws-zipformer-zh-en-3M-2025-12-20",
+    "hash": "68447f4fbc67e70eee3a93961f36e81e98f47aef73ce7e7ca00885c6cd3616a6",
+    "size": 32885699,
+    "kind": "tar",
+    "variant": "all"
+  },
+  {
+    "name": "3dspeaker_speech_campplus_sv_zh_en_16k-common_advanced",
+    "url": "https://github.com/k2-fsa/sherpa-onnx/releases/download/speaker-recongition-models/3dspeaker_speech_campplus_sv_zh_en_16k-common_advanced.onnx",
+    "target": "3dspeaker_speech_campplus_sv_zh_en_16k-common_advanced.onnx",
+    "hash": "53cab20ba8f2eb2f6e2d89ecc18e88ef3222169b61b4419cbc13666744a4574b",
+    "size": 28281165,
+    "kind": "file",
+    "variant": "all"
+  },
+  {
+    "name": "3dspeaker_speech_eres2netv2_sv_zh-cn_16k-common",
+    "url": "https://github.com/k2-fsa/sherpa-onnx/releases/download/speaker-recongition-models/3dspeaker_speech_eres2netv2_sv_zh-cn_16k-common.onnx",
+    "target": "3dspeaker_speech_eres2netv2_sv_zh-cn_16k-common.onnx",
+    "hash": "eda0bf86422a9725a3523d5a1d3d75dedf340664e0ba65cfc1c7b2a78b6cf0b5",
+    "size": 71441527,
+    "kind": "file",
+    "variant": "all"
+  },
+  {
+    "name": "gtcrn_simple",
+    "url": "https://github.com/k2-fsa/sherpa-onnx/releases/download/speech-enhancement-models/gtcrn_simple.onnx",
+    "target": "gtcrn_simple.onnx",
+    "hash": "e77603ac0c23dac3227dd2d7135b3a585cbee2679048aecfa886657d3ae1b534",
+    "size": 535638,
+    "kind": "file",
+    "variant": "all"
+  },
+  {
+    "name": "silero_vad",
+    "url": "https://github.com/k2-fsa/sherpa-onnx/releases/download/asr-models/silero_vad.onnx",
+    "target": "silero_vad.onnx",
+    "hash": "9e2449e1087496d8d4caba907f23e0bd3f78d91fa552479bb9c23ac09cbb1fd6",
+    "size": 643854,
+    "kind": "file",
+    "variant": "all"
+  }
+]

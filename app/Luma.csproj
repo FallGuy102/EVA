@@ -1,0 +1,26 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net10.0-windows10.0.19041.0</TargetFramework>
+    <UseWPF>true</UseWPF>
+    <UseWindowsForms>true</UseWindowsForms>
+    <PlatformTarget>x64</PlatformTarget>
+    <Nullable>enable</Nullable>
+    <AssemblyName>Luma</AssemblyName>
+    <Product>EVA</Product>
+    <AssemblyTitle>EVA</AssemblyTitle>
+    <Description>EVA 语音助手</Description>
+    <RootNamespace>Luma</RootNamespace>
+    <ApplicationIcon Condition="Exists('Luma.ico')">Luma.ico</ApplicationIcon>
+    <RestorePackagesWithLockFile>true</RestorePackagesWithLockFile>
+  </PropertyGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="eva-v1.bin" LogicalName="EVA.wake" />
+    <Compile Remove="AsrComparison.cs;SpeechModels.cs;GpuBudget.cs;DictationPipe.cs" />
+    <PackageReference Include="NAudio.WinMM" Version="2.2.1" />
+    <PackageReference Include="NAudio.Wasapi" Version="2.2.1" />
+    <PackageReference Include="System.Speech" Version="10.0.1" />
+    <Reference Include="sherpa-onnx"><HintPath>../lib/sherpa-onnx.dll</HintPath></Reference>
+    <Content Include="../lib/*.dll" Exclude="../lib/sherpa-onnx.dll"><Link>%(Filename)%(Extension)</Link><CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory></Content>
+  </ItemGroup>
+</Project>
